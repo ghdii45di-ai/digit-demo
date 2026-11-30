@@ -1,0 +1,11 @@
+{
+  "sklearn_version": "1.6.1",
+  "source": "Results printed by the project notebook on the 20% stratified test split (1,124 images). Training loss and iterations were also confirmed from the exported model files.",
+  "n_train": 4496,
+  "n_test": 1124,
+  "models": {
+    "perceptron":  {"test_accuracy": 95.73},
+    "mlp_relu":    {"test_accuracy": 97.78, "final_training_loss": 0.0030, "iterations": 300},
+    "mlp_sigmoid": {"test_accuracy": 98.04, "final_training_loss": 0.0223, "iterations": 300}
+  }
+}
